@@ -62,7 +62,7 @@ const PROJECTS = {
       links:[
         {name:'사이트 열기', url:'https://strictcolor.onrender.com/'}
       ],
-      desc:'사용자가 설정한 컬러 수와 비율에 맞는 레퍼런스를 찾아주는 페이지입니다. \n 아주 엄격하게요!',
+      desc:'사용자가 설정한 컬러 수와 비율에 맞는 레퍼런스를 찾아주는 페이지입니다. 아주 엄격하게요!',
       zusuk:'서버 부팅을 위해 1분정도가 소요될 수 있어요. 접속 후 조금만 기다려주세요.'},
     // {title:'월척!', kind:'수족관을 키우는 독서기록 앱', logo:STRICT_LOGO,
     //   color:['#4c68b0', '#44ddff'],
