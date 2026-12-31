@@ -33,7 +33,7 @@
 
 /* ───────── 1. 작업 목록 ───────── */
 /* Strictcolor 로고. 파일 대신 코드에 넣어 두어 더블클릭으로 열어도 보입니다. */
-const STRICT_LOGO = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 100 100"><path fill="#fffff1" d="M0 0h20v100H0z"/><path fill="#fff28b" d="M20 0h68v100H20z"/><path fill="#ff563d" d="M88 0h12v100H88z"/></svg>');
+const STRICT_LOGO = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 100 100"><path fill="#C9D6DF" d="M0 0h50v100H0z"/><path fill="#FFFBDB" d="M50 0h35v100H50z"/><path fill="#D98A6A" d="M85 0h15v100H85z"/></svg>');
 const PROJECTS = {
   dev: [
     {title:'라우프', kind:'루틴 관리 투두리스트 앱', logo:'wand', color:'#a4c667', tile:'#f6f6f6', radius:.23,
@@ -55,10 +55,10 @@ const PROJECTS = {
       */
     },
     {title:'Strictcolor', kind:'컬러 비율 별 레퍼런스 찾기 페이지', logo:STRICT_LOGO,
-      color:['#ece4b8', '#ffe45c', '#ff563d'],
+      color:['#afc3d1', '#f2e7a6', '#d98a6a'],
       side:'art', tile:'#f6f6f6', radius:.23,
       dust:['plus', 'flower'], count:22, hover:'spin',
-      bg:'#fffadb', ink:'#1f1a29',
+      bg:'#C9D6DF', ink:'#1f1a29',
       links:[
         {name:'사이트 열기', url:'https://strictcolor.onrender.com/'}
       ],
